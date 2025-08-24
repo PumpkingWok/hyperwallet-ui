@@ -1,0 +1,8 @@
+{
+  "short_name": "HyperWallet",
+  "name": "HyperWallet - A modular smart wallet for Hyperliquid",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#0a0a0a"
+}

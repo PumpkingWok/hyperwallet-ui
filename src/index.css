@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#0a0a0a] text-white;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideOut {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-[#111111] border border-[#2a2a2a] rounded-lg shadow-lg;
+  }
+
+  .btn-primary {
+    @apply px-4 py-2 bg-[#3772ff] text-white rounded-lg font-medium 
+           hover:bg-[#2861ff] transition-colors duration-200 
+           disabled:opacity-50 disabled:cursor-not-allowed
+           focus:outline-none focus:ring-2 focus:ring-[#3772ff] focus:ring-opacity-50;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 bg-[#1a1a1a] text-[#3772ff] border border-[#3772ff] rounded-lg font-medium 
+           hover:bg-[#3772ff] hover:text-white transition-all duration-200 
+           disabled:opacity-50 disabled:cursor-not-allowed
+           focus:outline-none focus:ring-2 focus:ring-[#3772ff] focus:ring-opacity-50;
+  }
+
+  .gradient-text {
+    @apply text-[#3772ff];
+  }
+
+  .input-primary {
+    @apply w-full bg-[#1a1a1a] border border-[#2a2a2a] rounded-lg p-2 
+           text-gray-200 placeholder-gray-600
+           focus:border-[#3772ff] focus:outline-none transition-colors;
+  }
+
+  .module-card {
+    @apply bg-[#111111] border border-[#2a2a2a] rounded-lg p-4 
+           hover:border-[#3772ff] transition-all duration-200 cursor-pointer;
+  }
+
+  .module-card.active {
+    @apply border-[#3772ff] bg-[#1a1a1a];
+  }
+
+  .module-header {
+    @apply flex justify-between items-center;
+  }
+
+  .module-title {
+    @apply font-semibold text-gray-200;
+  }
+
+  .module-address {
+    @apply text-gray-500 font-mono text-sm mt-1;
+  }
+
+  .module-content {
+    @apply mt-4 space-y-4;
+  }
+
+  .status-message {
+    @apply p-4 rounded-lg border;
+  }
+
+  .status-message.error {
+    @apply bg-red-900/20 border-red-500 text-red-500;
+  }
+
+  .status-message.success {
+    @apply bg-green-900/20 border-green-500 text-green-500;
+  }
+
+  .status-message.info {
+    @apply bg-blue-900/20 border-blue-500 text-blue-500;
+  }
+
+  .status-message.warning {
+    @apply bg-yellow-900/20 border-yellow-500 text-yellow-500;
+  }
+}
